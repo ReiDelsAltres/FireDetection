@@ -1,0 +1,7 @@
+path: C:/Projects/VisualStudio/FireDetection
+train: train/images
+val: train/images
+
+names:
+  0: fire
+  1: smoke
