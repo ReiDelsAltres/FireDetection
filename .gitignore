@@ -361,3 +361,17 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Project-specific ignores
+# Local Visual Studio history
+.vshistory/
+
+# Model training outputs and temporary folders
+runs/
+train/
+.onnx
+# Ensure obj folders are ignored
+obj/
+/yolov4.onnx
+/yolov4-tiny.onnx
+/yolov8n.pt
